@@ -13,7 +13,8 @@
 
 ## 报告入口
 
-- **完整报告（推荐）**：[index.html](index.html) —— 自包含单页 HTML，双击可离线打开
+- **在线报告（GitHub Pages）**：<https://yixiangye43-afk.github.io/claude-code-codex-cn-guide/>
+- **完整报告（离线）**：[index.html](index.html) —— 自包含单页 HTML，双击可离线打开
 - **本文件**：一分钟速览版
 
 ## 一分钟看懂
